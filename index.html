@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>To Do App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="todo-app">
+    <div id="nav-bar">
+      <h2>To Do List</h2>
+      <div id="hamburger" title="Saved Lists">&#9776;</div>
+    </div>
+    <div id="input-row">
+      <input id="task-input" type="text" placeholder="Add new task" />
+      <button id="add-btn">Add</button>
+      <button id="save-btn">Save</button>
+    </div>
+    <ul id="task-list"></ul>
+  </div>
+
+  <!-- Saved lists panel -->
+  <div id="list-panel" class="hidden">
+    <h3>Saved Lists</h3>
+    <ul id="saved-lists"></ul>
+    <button id="new-list-btn">New List</button>
+    <button id="close-panel">Close</button>
+  </div>
+
+  <!-- Overlay -->
+  <div id="panel-overlay" class="hidden"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
